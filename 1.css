@@ -1,0 +1,59 @@
+#b {background-color: rgb(255, 255, 255);}
+#logo {color: rgb(203, 0, 0); font-family:cursive;}
+#p{
+    border: none;
+    padding: 10px 15px;
+    background-color: rgb(113, 0, 0);
+    border-radius: 14px;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-weight: bold;
+    border: 2px solid #000000;
+    margin: 10px 1400px;
+}
+#c{font-family:monospace}
+#l{margin: -80px 500px;}
+#bread{margin: 0px 700px;}
+#m{margin: -70px 200px;}
+#d{margin: 0px 700px;}
+#dtx{margin: -20px 500px;}
+#mw{margin: -70px 400px;}
+#s{margin: 0px 700px;}
+#sm{margin: -90px 500px;}
+#team{color: rgb(0, 113, 233) ;
+      font-family: 'Times New Roman', Times, serif;
+       font-style: italic;}
+#KHAIRY{color: rgb(0, 113, 233);
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;}
+#nb{background-color: darkred;
+    border: none;
+    border-radius: 7px;
+    color: #fff;
+    font-size: 20px;
+    border: 2px solid #000000;
+}
+#home{
+    border: none;
+    padding: 15px 15px;
+    background-color: darkred;
+    border-radius: 100px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+    border: 2px solid #000000;
+    margin: 1px 0px;
+}
+#bf { background-color: rgb(42, 42, 42);
+    margin: 0;
+    padding: 0;
+    position:absolute ;
+    top: 50%;
+    left: 50%;
+    color: rgb(255, 255, 255);
+    text-align:center;
+    transform: translate(-50%, -30%);
+}
+#le{color: rgb(176, 0, 0);
+     font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+#hc{margin: -70px 300px;}
